@@ -1,0 +1,92 @@
+body{
+	background-color:#67726f ;
+	text-align: center;
+	font-family: serif;
+	margin: 0px;
+	margin-top: 15px;
+	color: white;
+	font-size: 20px;
+	margin-right: 150px;
+	margin-left: 150px;
+	
+}
+h1{
+	font-size: none;
+	text-shadow:50px;
+}
+.navbar ul{
+	list-style-type: none;
+	background-color:lightgrey;
+	padding: 0px;
+	margin: 0px;
+	overflow: hidden;
+}
+.navbar a{
+	color: black;
+	text-decoration: none;
+	padding: 15px;  
+	display: block;
+	text-align: center;}
+	.navbar a:hover{
+		background-color: darkgrey;
+		font-weight: bolder;
+
+
+	}
+	.navbar li{
+		float:left;
+		color: #57726f ;
+	}
+	img{
+		
+		width:350px;
+
+	}
+	footer{
+		background-color:#46626f ;
+	}
+	.dropdown{display: none;}
+
+ul li:hover .dropdown{
+	display: block;
+	position: absolute;
+	cursor: pointer;
+	text-decoration: none;
+	padding: 10px 15px;
+
+}
+
+}
+yes{
+	display: grid;
+	grid-template-columns: auto auto auto;
+	border:solid white;
+
+}
+.container{
+	display: grid;
+	grid-template-columns: auto auto auto;
+	grid-template-rows:auto auto auto ;
+	border-radius: 15px;
+}
+
+
+}
+main img{
+	width: 150px;
+	height: 200px;
+}
+.container1{
+	width: 80%;
+	margin: 50px auto;
+	display: flex;
+	justify-content: space-between;
+	flex-wrap: wrap;
+}
+.form-container{	flex: 1;
+	margin-right: 50px;}
+.content{
+	flex: 1;
+	color: #fff;
+
+}
